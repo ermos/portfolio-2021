@@ -3,34 +3,33 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "nuxt",
+    "dev": "nuxt dev",
     "build": "nuxt build",
-    "start": "nuxt start",
+    "start": "nuxt preview",
     "generate": "nuxt generate",
-    "lint:js": "eslint --ext \".js,.vue\" --ignore-path .gitignore .",
-    "lint": "npm run lint:js",
-    "deploy": "nuxt generate && push-dir --dir=dist --branch=gh-pages --cleanup"
+    "lint": "eslint .",
+    "deploy": "nuxt generate && gh-pages --dist .output/public --branch gh-pages --dotfiles",
+    "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "@nuxtjs/google-fonts": "^1.3.0",
     "aos": "^2.3.4",
-    "core-js": "^3.9.1",
-    "nuxt": "^2.15.3"
+    "nuxt": "^4.7.1"
   },
   "devDependencies": {
-    "@fortawesome/free-brands-svg-icons": "^5.15.3",
-    "@fortawesome/free-regular-svg-icons": "^5.15.3",
-    "@fortawesome/free-solid-svg-icons": "^5.15.3",
-    "@nuxtjs/eslint-config": "^6.0.0",
-    "@nuxtjs/eslint-module": "^3.0.2",
-    "babel-eslint": "^10.1.0",
-    "eslint": "^7.22.0",
-    "eslint-config-prettier": "^8.1.0",
-    "eslint-plugin-nuxt": "^2.0.0",
-    "eslint-plugin-prettier": "^3.3.1",
-    "eslint-plugin-vue": "^7.7.0",
-    "nuxt-fontawesome": "^0.4.0",
+    "@fortawesome/free-brands-svg-icons": "^6.7.2",
+    "@fortawesome/free-solid-svg-icons": "^6.7.2",
+    "eslint": "^9.39.5",
     "prettier": "^2.2.1",
-    "push-dir": "^0.4.1"
+    "@fortawesome/fontawesome-svg-core": "^6.7.2",
+    "@fortawesome/vue-fontawesome": "^3.3.3",
+    "@nuxt/eslint": "^1.9.0",
+    "gh-pages": "^6.3.0"
+  },
+  "overrides": {
+    "css-what": "^8.1.0",
+    "tar": "^8.1.5"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }

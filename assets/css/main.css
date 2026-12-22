@@ -1,4 +1,4 @@
-@import "~assets/css/module/reset.css";
+@import "./module/reset.css";
 
 :root{
     /* Configuration */
