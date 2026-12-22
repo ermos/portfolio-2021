@@ -7,6 +7,7 @@
 <script>
 export default {
   name: 'Btn',
+  emits: ['click'],
 }
 </script>
 

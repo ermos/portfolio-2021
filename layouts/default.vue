@@ -1,11 +1,11 @@
 <template>
   <div>
-    <Nuxt />
+    <slot />
   </div>
 </template>
 
 <style>
-#app {
+#__nuxt {
   height: 100vh;
   display: flex;
   flex-direction: column;

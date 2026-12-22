@@ -76,11 +76,8 @@
 </template>
 
 <script>
-import Btn from '../components/Btn'
-
 export default {
   name: 'Project',
-  components: [Btn],
   data() {
     return {
       current: 0,
